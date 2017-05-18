@@ -46,3 +46,5 @@ rails --version
 ### Bonus track
 
 [Desafíos: Solucionar tests que están fallando y agregar listas a los boards](https://drive.google.com/file/d/0B2EVqmUnV6dJSnFPQVlud3dKekE/view)
+
+Para preguntas sobre los desafíos podemos comunicarnos a través de nuestro [team de slack](https://goo.gl/a1fWHN).
