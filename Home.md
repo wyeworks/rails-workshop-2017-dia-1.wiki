@@ -4,11 +4,30 @@ En este workshop vamos a construir una aplicación sencilla basada en la aplicac
 
 ## Requisitos
 
-TBD
+- [VirtualBox](https://www.virtualbox.org/wiki/Downloads)
+- [Vagrant](https://www.vagrantup.com/downloads.html)
+- Editor de código con soporte para Ruby/HTML/CSS/JS (puede ser [Sublime](https://www.sublimetext.com/) o [Atom](https://atom.io/)).
 
-Tenemos una máquina virtual donde ya están preinstaladas todas las herramientas necesarias para poder realizar el workshop.
+Tenemos una máquina virtual donde ya están preinstaladas todas las herramientas necesarias para poder realizar el workshop. Para crearse una instancia de esa máquina debemos correr los siguientes comandos en una terminal de comandos:
 
-TODO: link a la máquina virtual
+```bash
+vagrant init wyeworks/workshop-ruby-on-rails-2017
+vagrant up --provider virtualbox
+```
+
+Estos dos comandos descargan nuestro template de máquina virtual con todas las herramientas instaladas y crean una nueva instancia lista para usar.
+
+Para verificar que haya quedado funcionando correctamente podemos conectarnos a esa máquina virtual a través de ssh:
+
+```bash
+vagrant ssh
+```
+
+y, una vez conectados, correr el siguiente comando que nos indicará la versión de Rails instalada (5.1.1):
+
+```bash
+rails --version
+```
 
 ## Lista de pasos del workshop
 
@@ -27,17 +46,3 @@ TODO: link a la máquina virtual
 ### Bonus track
 
 [Desafíos: Solucionar tests que están fallando y agregar listas a los boards](https://drive.google.com/file/d/0B2EVqmUnV6dJSnFPQVlud3dKekE/view)
-
-### Día 2
-
-1. Revisión del desafío 1: Solucionar tests que fallan
-2. Revisión del desafío 2: Listas en los board
-3. Agregar tarjetas a las listas
-4. Tests de sistemas
-5. Importar boards de Trello
-
-Además:
-- Introducción a Git
-- Diferentes tipos de testing en Rails
-- Debugger
-- Profundizar en asociaciones
