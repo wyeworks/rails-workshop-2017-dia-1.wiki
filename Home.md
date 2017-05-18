@@ -33,15 +33,15 @@ rails --version
 
 ### Día 1
 
-1. [Setup del proyecto](https://github.com/wyeworks/rails-workshop-2017/wiki/1.1:-Setup-del-Proyecto)
-2. [CRUD de boards](https://github.com/wyeworks/rails-workshop-2017/wiki/1.2:-CRUD-de-Boards)
-3. [Estilos CSS](https://github.com/wyeworks/rails-workshop-2017/wiki/1.3:-Estilos-CSS)
-4. [Barra de navegación y layout](https://github.com/wyeworks/rails-workshop-2017/wiki/1.4:-Barra-de-Navegaci%C3%B3n-y-Layout)
-5. [Validaciones](https://github.com/wyeworks/rails-workshop-2017/wiki/1.5:-Validaciones)
-6. [Mejoras al formulario de boards](https://github.com/wyeworks/rails-workshop-2017/wiki/1.6:-Mejoras-al-formulario-de-boards)
-7. [Autenticación](https://github.com/wyeworks/rails-workshop-2017/wiki/1.7:-Autenticaci%C3%B3n)
-8. [Asociaciones](https://github.com/wyeworks/rails-workshop-2017/wiki/1.8:-Asociaciones)
-9. [Deployment en Heroku](https://github.com/wyeworks/rails-workshop-2017/wiki/1.9:-Deployment)
+1. [Setup del proyecto](https://github.com/wyeworks/rails-workshop-2017-dia-1/wiki/1.1:-Setup-del-Proyecto)
+2. [CRUD de boards](https://github.com/wyeworks/rails-workshop-2017-dia-1/wiki/1.2:-CRUD-de-Boards)
+3. [Estilos CSS](https://github.com/wyeworks/rails-workshop-2017-dia-1/wiki/1.3:-Estilos-CSS)
+4. [Barra de navegación y layout](https://github.com/wyeworks/rails-workshop-2017-dia-1/wiki/1.4:-Barra-de-Navegaci%C3%B3n-y-Layout)
+5. [Validaciones](https://github.com/wyeworks/rails-workshop-2017-dia-1/wiki/1.5:-Validaciones)
+6. [Mejoras al formulario de boards](https://github.com/wyeworks/rails-workshop-2017-dia-1/wiki/1.6:-Mejoras-al-formulario-de-boards)
+7. [Autenticación](https://github.com/wyeworks/rails-workshop-2017-dia-1/wiki/1.7:-Autenticaci%C3%B3n)
+8. [Asociaciones](https://github.com/wyeworks/rails-workshop-2017-dia-1/wiki/1.8:-Asociaciones)
+9. [Deployment en Heroku](https://github.com/wyeworks/rails-workshop-2017-dia-1/wiki/1.9:-Deployment)
 
 ### Bonus track
 
