@@ -5,25 +5,13 @@ En este workshop vamos a construir una aplicación sencilla basada en la aplicac
 ## Requisitos
 
 - [VirtualBox](https://www.virtualbox.org/wiki/Downloads)
-- [Vagrant](https://www.vagrantup.com/downloads.html)
 - Editor de código con soporte para Ruby/HTML/CSS/JS (puede ser [Sublime](https://www.sublimetext.com/) o [Atom](https://atom.io/)).
 
-Tenemos una máquina virtual donde ya están preinstaladas todas las herramientas necesarias para poder realizar el workshop. Para crearse una instancia de esa máquina debemos correr los siguientes comandos en una terminal de comandos:
+Tenemos una máquina virtual donde ya están preinstaladas todas las herramientas necesarias para poder realizar el workshop. 
+Esta máquina contiene Ubuntu 16.04 LTE y todas las herramientas necesarias para trabajar en el workshop.
 
-```bash
-vagrant init wyeworks/workshop-ruby-on-rails-2017
-vagrant up --provider virtualbox
-```
-
-Estos dos comandos descargan nuestro template de máquina virtual con todas las herramientas instaladas y crean una nueva instancia lista para usar.
-
-Para verificar que haya quedado funcionando correctamente podemos conectarnos a esa máquina virtual a través de ssh:
-
-```bash
-vagrant ssh
-```
-
-y, una vez conectados, correr el siguiente comando que nos indicará la versión de Rails instalada (5.1.1):
+Para iniciar esta máquina virtual simplemente hay que darle `Start` desde VirtualBox.
+Una vez que Ubuntu haya booteado se corre el siguiente comando desde la terminal que nos indicará la versión de Rails instalada (5.1.1):
 
 ```bash
 rails --version
